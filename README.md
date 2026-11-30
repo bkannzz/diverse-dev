@@ -5,6 +5,15 @@ Programa que imprime meu cartão de apresentação.
 node src/index.js# cartao-dev
 Feito por Rebecca Lobato na Ada Tech.
 
+## Aula 3:
+Estudamos sobre if, else e else if, e fizemos algumas atividades.
+
+## Aula 4:
+Aprendemos sobre Funções em JavaScript e para ajudar a memorizar fizemos 4 exercicíos (primos, fatorial, tabuada e fizzbuzz).
+
+## Aula 5:
+Fizemos diversos exercicíos de laços de repetição e estruturas condicionais, também usando funções.
+
 ## Aula 6:
 ## Gerenciador de alunos
 
